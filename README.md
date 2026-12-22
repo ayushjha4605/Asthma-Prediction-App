@@ -30,4 +30,4 @@ streamlit run app_ultra.py
 
 ## Author
 
-Ayush Kumar Jha — BS Computer Science & Data Analytics, IIT Patna (Class of 2028).
+Ayush Kumar Jha — Computer Science & Data Analytics, IIT Patna (Class of 2028).
